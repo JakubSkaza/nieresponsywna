@@ -1,0 +1,20 @@
+{
+	"geolocation": {
+		"data": {
+			"city": "Wroclaw",
+			"country": {
+				"code": "PL",
+				"name": "Poland"
+			},
+			"subdivision": {
+				"code": "02",
+				"name": "Lower Silesia"
+			},
+			"timezone": "Europe/Warsaw",
+			"latitude": 51.1193,
+			"longitude": 17.0258,
+			"postalCode": "50-201"
+		},
+		"timestamp": 1776373858575
+	}
+}
