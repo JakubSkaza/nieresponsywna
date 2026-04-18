@@ -708,3 +708,66 @@ button,
 .spacer-m {
     padding-top: 26px;
 }
+
+.about-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.img {
+    width: 100%;
+}
+
+.grid-div {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1.25rem;
+}
+
+.text-2rem {
+    font-size: 2rem;
+    font-family: var(--font-ui);
+}
+
+.sans-serif {
+    font-family: var(--font-ui);
+}
+
+.link-grid {
+    color: var(--text);
+    font-size: 2rem;
+}
+
+.text-align-center {
+    text-align: center;
+}
+
+.belka-black {
+    height: 30px;
+    background-color: #383838;
+    margin-top: 24px;
+}
+
+.stopka {
+    padding: 120px 0% 0px;
+}
+
+.subscribe {
+    background-color: #BFBDB7;
+    text-align: center;
+    padding-bottom: 16px;
+    padding-top: 16px;
+    margin-top: 24px;
+}
+
+.padding-global {
+    padding-left: 3%;
+    padding-right: 3%;
+}
+
+.glightbox {
+}
